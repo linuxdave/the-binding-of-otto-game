@@ -1,0 +1,21 @@
+# HOT TIPS — edit this file to change the title-screen tips.
+# Put one complete tip on each line. Add as many lines as you like.
+# Blank lines and lines beginning with # are ignored. Exact duplicates are ignored.
+# Keep tips short: one or two sentences (ideally under 200 characters).
+# Plain text only. HTML is displayed as text, not as formatting.
+# Save this file and reload the game. Tips change about every 7 seconds on the title.
+
+Keep moving. A tiny sidestep can save a heart.
+Watch an enemy’s wind-up before choosing when to dash.
+Rocks stop shots. Water lets them fly across.
+Shoot cracked crates. Some hide coins.
+A glowing snack won’t eat itself. Walk into it to collect it.
+Your snacks combine. Pause to read what you’ve collected.
+The Combination lab lets you test two-snack experiments.
+Clear the room to open its doors.
+Need a breather? Pause whenever you like.
+Saving a heart can matter more than landing one extra shot.
+Aim with the mouse, arrow keys, or right stick.
+Try moving one way while aiming another.
+Your first snack is waiting at the entrance.
+Questionable snacks. Surprisingly useful life choices.

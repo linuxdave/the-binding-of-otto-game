@@ -1,0 +1,22 @@
+/* Story UI stays separate from the playfield and the ordinary game menus. */
+.story-screen{position:absolute;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:.8em;padding:2em 4.5em;background:radial-gradient(ellipse at 50% 35%,#36574b,#172b2c 80%);color:#f5edcc;text-align:center}
+.story-header{display:flex;align-items:center;justify-content:space-between;gap:1em;min-height:1.2em}
+.story-eyebrow{margin:0;font-size:max(.78em,10px);font-weight:900;letter-spacing:.17em;color:#cbdc9e}
+.story-position{font-size:max(.7em,10px);font-weight:700;letter-spacing:.12em;color:#acc1ac}
+.story-illustration{position:relative;min-height:0;width:100%;overflow:hidden;border:1px solid #c5ddaa55;border-radius:1.1em;background:#203b38;box-shadow:0 .5em 1.7em #091c2280}
+.story-scene-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:2em;background:radial-gradient(circle at 67% 27%,#eac88055 0 8%,transparent 8.2%),linear-gradient(150deg,#5c9ca0,#739863 55%,#3f6859);color:#f5efd4}
+.story-scene-fallback strong{font-size:2.5em;font-weight:900;text-shadow:0 .06em .1em #18363199}
+.story-screen[data-frame="tummy"] .story-scene-fallback{background:radial-gradient(ellipse at 50% 30%,#81905a,#365747)}
+.story-screen[data-frame="launch"] .story-scene-fallback{background:linear-gradient(#76a4b0,#c8c99c)}
+.story-screen[data-frame="cave"] .story-scene-fallback{background:radial-gradient(ellipse at 55% 75%,#243a38 0 22%,#887553 23%,#617052 60%,#b3bb82)}
+.story-screen[data-frame="home"] .story-scene-fallback{background:linear-gradient(150deg,#d5a482,#aeae71 45%,#527669)}
+.story-image{position:relative;display:block;width:100%;height:100%;object-fit:contain;background:#203b38}
+.story-caption{align-self:center;justify-self:center;width:100%;max-width:52em;min-height:2.8em;display:grid;place-items:center;margin:0;font-size:max(1.25em,13px);line-height:1.4;font-weight:700;text-wrap:pretty;color:#f7efd4}
+.story-actions{display:flex;justify-content:center;align-items:stretch;gap:.8em;flex-wrap:wrap}
+.story-actions .illustrated-button{grid-template-columns:2em minmax(0,1fr);gap:.65em;min-width:10em;padding:.65em 1em;font-size:max(.85em,11px)}
+.story-actions .illustrated-button>.menu-icon{width:2em;height:2em}
+.story-actions button:disabled{opacity:.35;cursor:default;filter:none;transform:none}
+.story-reveal:not(.is-paused) .story-image{animation:story-fade-in .35s ease-out both}
+@keyframes story-fade-in{from{opacity:0}to{opacity:1}}
+@media(max-width:900px){.story-screen{padding:1.3em 2.5em;gap:.6em}.story-caption{font-size:max(1.35em,13px)}.story-actions{gap:.6em}.story-actions .illustrated-button{min-width:9em}}
+@media(prefers-reduced-motion:reduce){.story-reveal .story-image{animation:none}}

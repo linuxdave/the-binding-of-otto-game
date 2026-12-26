@@ -1,0 +1,14 @@
+{
+  "name": "binding-of-otto",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "The Binding of Otto \u2014 an original playful top-down roguelite adventure",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

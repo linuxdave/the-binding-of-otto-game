@@ -1,0 +1,20 @@
+THE BINDING OF OTTO • v0.5.0
+An offline, browser-based adventure by LinuxDave and family.
+
+PLAY
+Open The-Binding-of-Otto.html in a current desktop browser.
+On Windows, use your Start menu shortcut after installing.
+
+KEYBOARD
+WASD move; mouse + hold left click aim/fire; arrows aim/fire;
+Space dash; E or Enter interact; Esc/P pause.
+
+CONTROLLER
+Left stick move; right stick aim and fire; RT attack;
+LT/LB dash; A interact/confirm; B back; Menu pauses.
+
+No internet, browser download, or account needed. Progress is saved
+in your browser's local storage, subject to your browser's policies.
+Use the same browser and file location for continuing play.
+
+https://github.com/linuxdave/the-binding-of-otto-game/releases/latest

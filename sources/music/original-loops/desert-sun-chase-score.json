@@ -1,0 +1,4089 @@
+{
+  "id": "desert-boss",
+  "file": "desert-sun-chase",
+  "title": "Sun Chase",
+  "bpm": 122,
+  "key": "A harmonic minor",
+  "lead": "pluck",
+  "atmosphere": "syncopated plucks, low drum answers, driving sand shuffle",
+  "chords": [
+    [
+      45,
+      48,
+      52,
+      59
+    ],
+    [
+      41,
+      45,
+      48,
+      52
+    ],
+    [
+      43,
+      47,
+      50,
+      53
+    ],
+    [
+      40,
+      44,
+      47,
+      50
+    ]
+  ],
+  "melody": [
+    [
+      81,
+      76,
+      80,
+      81
+    ],
+    [
+      77,
+      72,
+      76
+    ],
+    [
+      79,
+      74,
+      71,
+      74
+    ],
+    [
+      80,
+      76,
+      71
+    ],
+    [
+      84,
+      81,
+      80,
+      76
+    ],
+    [
+      81,
+      77,
+      76
+    ],
+    [
+      83,
+      79,
+      74,
+      71
+    ],
+    [
+      80,
+      83,
+      81
+    ]
+  ],
+  "rhythm": [
+    0,
+    0.75,
+    2,
+    3.25
+  ],
+  "events": [
+    {
+      "beat": 0.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 0.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 0.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 1.5,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 1.525,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 1.55,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 3.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 3.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 3.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 0,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 1.5,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 2.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 3.5,
+      "kind": "bass",
+      "pitch": 45,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 0,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 0.75,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 2,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 3.25,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 0,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 1.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 2,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 3.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 1,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 3,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 0.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 0.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 1.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 1.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 2.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 2.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 3.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 3.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 4.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 4.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 4.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 5.5,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 5.525,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 5.55,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 7.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 7.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 7.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 4,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 5.5,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 6.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 7.5,
+      "kind": "bass",
+      "pitch": 45,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 4,
+      "kind": "pluck",
+      "pitch": 77,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 4.75,
+      "kind": "pluck",
+      "pitch": 72,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 6,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 4,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 5.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 6,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 7.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 5,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 7,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 4.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 4.5600000000000005,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 5.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 5.5600000000000005,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 6.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 6.5600000000000005,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 7.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 7.5600000000000005,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 8.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 8.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 8.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 9.5,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 9.525,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 9.55,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 11.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 11.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 11.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 8,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 9.5,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 10.5,
+      "kind": "bass",
+      "pitch": 36,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 11.5,
+      "kind": "bass",
+      "pitch": 41,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 8,
+      "kind": "pluck",
+      "pitch": 79,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 8.75,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 10,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 11.25,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 8,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 9.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 10,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 11.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 9,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 11,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 8.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 8.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 9.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 9.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 10.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 10.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 11.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 11.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 12.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 12.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 12.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 13.5,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 13.525,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 13.55,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 15.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 15.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 15.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 12,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 13.5,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 14.5,
+      "kind": "bass",
+      "pitch": 36,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 15.5,
+      "kind": "bass",
+      "pitch": 41,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 12,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 12.75,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 14,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 12,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 13.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 14,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 15.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 13,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 15,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 12.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 12.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 13.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 13.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 14.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 14.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 15.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 15.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 15.0,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": -0.3
+    },
+    {
+      "beat": 15.25,
+      "kind": "tom",
+      "pitch": 45,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.0
+    },
+    {
+      "beat": 15.5,
+      "kind": "tom",
+      "pitch": 42,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.3
+    },
+    {
+      "beat": 16.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 16.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 16.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 17.5,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 17.525,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 17.55,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 19.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 19.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 19.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 16,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 17.5,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 18.5,
+      "kind": "bass",
+      "pitch": 38,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 19.5,
+      "kind": "bass",
+      "pitch": 43,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 16,
+      "kind": "pluck",
+      "pitch": 84,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 16.75,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 18,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 19.25,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 16,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 17.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 18,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 19.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 17,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 19,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 16.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 16.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 17.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 17.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 18.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 18.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 19.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 19.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 20.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 20.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 20.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 21.5,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 21.525,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 21.55,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 23.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 23.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 23.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 20,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 21.5,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 22.5,
+      "kind": "bass",
+      "pitch": 38,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 23.5,
+      "kind": "bass",
+      "pitch": 43,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 20,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 20.75,
+      "kind": "pluck",
+      "pitch": 77,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 22,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 20,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 21.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 22,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 23.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 21,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 23,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 20.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 20.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 21.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 21.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 22.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 22.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 23.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 23.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 24.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 24.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 24.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 25.5,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 25.525,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 25.55,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 27.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 27.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 27.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 24,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 25.5,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 26.5,
+      "kind": "bass",
+      "pitch": 35,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 27.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 24,
+      "kind": "pluck",
+      "pitch": 83,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 24.75,
+      "kind": "pluck",
+      "pitch": 79,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 26,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 27.25,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 24,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 25.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 26,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 27.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 25,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 27,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 24.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 24.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 25.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 25.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 26.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 26.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 27.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 27.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 28.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 28.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 28.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 29.5,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 29.525,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 29.55,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 31.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 31.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 31.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 28,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 29.5,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 30.5,
+      "kind": "bass",
+      "pitch": 35,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 31.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 28,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 28.75,
+      "kind": "pluck",
+      "pitch": 83,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 30,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 28,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 29.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 30,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 31.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 29,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 31,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 28.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 28.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 29.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 29.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 30.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 30.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 31.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 31.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 31.0,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": -0.3
+    },
+    {
+      "beat": 31.25,
+      "kind": "tom",
+      "pitch": 45,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.0
+    },
+    {
+      "beat": 31.5,
+      "kind": "tom",
+      "pitch": 42,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.3
+    },
+    {
+      "beat": 32.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 32.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 32.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 33.5,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 33.525,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 33.55,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 35.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 35.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 35.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 32,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 33.5,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 34.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 35.5,
+      "kind": "bass",
+      "pitch": 45,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 32,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 32.75,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 34,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 35.25,
+      "kind": "pluck",
+      "pitch": 93,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 32,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 33.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 34,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 35.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 33,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 35,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 32.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 32.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 33.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 33.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 34.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 34.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 35.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 35.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 36.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 36.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 36.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 37.5,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 37.525,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 37.55,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 39.0,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 39.025,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 39.05,
+      "kind": "wood",
+      "pitch": 71,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 36,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 37.5,
+      "kind": "bass",
+      "pitch": 33,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 38.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 39.5,
+      "kind": "bass",
+      "pitch": 45,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 36,
+      "kind": "pluck",
+      "pitch": 77,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 36.75,
+      "kind": "pluck",
+      "pitch": 72,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 38,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 36,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 37.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 38,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 39.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 37,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 39,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 36.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 36.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 37.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 37.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 38.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 38.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 39.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 39.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 40.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 40.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 40.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 41.5,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 41.525,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 41.55,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 43.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 43.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 43.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 40,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 41.5,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 42.5,
+      "kind": "bass",
+      "pitch": 36,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 43.5,
+      "kind": "bass",
+      "pitch": 41,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 40,
+      "kind": "pluck",
+      "pitch": 79,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 40.75,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 42,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 43.25,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 40,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 41.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 42,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 43.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 41,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 43,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 40.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 40.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 41.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 41.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 42.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 42.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 43.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 43.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 44.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 44.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 44.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 45.5,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 45.525,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 45.55,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 47.0,
+      "kind": "wood",
+      "pitch": 57,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 47.025,
+      "kind": "wood",
+      "pitch": 60,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 47.05,
+      "kind": "wood",
+      "pitch": 64,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 44,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 45.5,
+      "kind": "bass",
+      "pitch": 29,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 46.5,
+      "kind": "bass",
+      "pitch": 36,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 47.5,
+      "kind": "bass",
+      "pitch": 41,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 44,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 44.75,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 46,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 44,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 45.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 46,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 47.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 45,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 47,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 44.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 44.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 45.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 45.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 46.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 46.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 47.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 47.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 47.0,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": -0.3
+    },
+    {
+      "beat": 47.25,
+      "kind": "tom",
+      "pitch": 45,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.0
+    },
+    {
+      "beat": 47.5,
+      "kind": "tom",
+      "pitch": 42,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.3
+    },
+    {
+      "beat": 48.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 48.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 48.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 49.5,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 49.525,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 49.55,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 51.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 51.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 51.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 48,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 49.5,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 50.5,
+      "kind": "bass",
+      "pitch": 38,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 51.5,
+      "kind": "bass",
+      "pitch": 43,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 48,
+      "kind": "pluck",
+      "pitch": 84,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 48.75,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 50,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 51.25,
+      "kind": "pluck",
+      "pitch": 88,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 48,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 49.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 50,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 51.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 49,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 51,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 48.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 48.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 49.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 49.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 50.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 50.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 51.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 51.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 52.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 52.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 52.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 53.5,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 53.525,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 53.55,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 55.0,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 55.025,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 55.05,
+      "kind": "wood",
+      "pitch": 65,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 52,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 53.5,
+      "kind": "bass",
+      "pitch": 31,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 54.5,
+      "kind": "bass",
+      "pitch": 38,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 55.5,
+      "kind": "bass",
+      "pitch": 43,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 52,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 52.75,
+      "kind": "pluck",
+      "pitch": 77,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 54,
+      "kind": "pluck",
+      "pitch": 76,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 52,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 53.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 54,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 55.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 53,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 55,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 52.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 52.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 53.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 53.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 54.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 54.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 55.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 55.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 56.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 56.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 56.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 57.5,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 57.525,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 57.55,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 59.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 59.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 59.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 56,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 57.5,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 58.5,
+      "kind": "bass",
+      "pitch": 35,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 59.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 56,
+      "kind": "pluck",
+      "pitch": 83,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 56.75,
+      "kind": "pluck",
+      "pitch": 79,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 58,
+      "kind": "pluck",
+      "pitch": 74,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 59.25,
+      "kind": "pluck",
+      "pitch": 71,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": 0.13
+    },
+    {
+      "beat": 56,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 57.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 58,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 59.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 57,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 59,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 56.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 56.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 57.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 57.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 58.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 58.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 59.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 59.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 60.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 60.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 60.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 61.5,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 61.525,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 61.55,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 63.0,
+      "kind": "wood",
+      "pitch": 56,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": -0.25
+    },
+    {
+      "beat": 63.025,
+      "kind": "wood",
+      "pitch": 59,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.0
+    },
+    {
+      "beat": 63.05,
+      "kind": "wood",
+      "pitch": 62,
+      "duration": 0.85,
+      "gain": 0.03,
+      "pan": 0.25
+    },
+    {
+      "beat": 60,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 61.5,
+      "kind": "bass",
+      "pitch": 28,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 62.5,
+      "kind": "bass",
+      "pitch": 35,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 63.5,
+      "kind": "bass",
+      "pitch": 40,
+      "duration": 0.38,
+      "gain": 0.12,
+      "pan": 0
+    },
+    {
+      "beat": 60,
+      "kind": "pluck",
+      "pitch": 80,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 60.75,
+      "kind": "pluck",
+      "pitch": 83,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 62,
+      "kind": "pluck",
+      "pitch": 81,
+      "duration": 0.9,
+      "gain": 0.077,
+      "pan": -0.13
+    },
+    {
+      "beat": 60,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 61.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 62,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 63.5,
+      "kind": "kick",
+      "pitch": 33,
+      "duration": 0.36,
+      "gain": 0.14,
+      "pan": 0
+    },
+    {
+      "beat": 61,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 63,
+      "kind": "tom",
+      "pitch": 43,
+      "duration": 0.25,
+      "gain": 0.062,
+      "pan": 0.17
+    },
+    {
+      "beat": 60.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 60.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 61.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 61.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 62.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 62.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 63.0,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.031,
+      "pan": 0.35
+    },
+    {
+      "beat": 63.56,
+      "kind": "hat",
+      "pitch": 90,
+      "duration": 0.13,
+      "gain": 0.023,
+      "pan": -0.35
+    },
+    {
+      "beat": 63.0,
+      "kind": "tom",
+      "pitch": 48,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": -0.3
+    },
+    {
+      "beat": 63.25,
+      "kind": "tom",
+      "pitch": 45,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.0
+    },
+    {
+      "beat": 63.5,
+      "kind": "tom",
+      "pitch": 42,
+      "duration": 0.22,
+      "gain": 0.038,
+      "pan": 0.3
+    }
+  ]
+}
